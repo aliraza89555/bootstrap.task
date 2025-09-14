@@ -1,0 +1,48 @@
+/* Example custom CSS */
+body {
+  font-family: Arial, sans-serif;
+}
+.navbar-brand {
+  font-weight: bold;
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.store-name {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #00c3ff;
+}
+
+.footer p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #aaa;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #00c3ff;
+}
